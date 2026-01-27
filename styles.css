@@ -1,0 +1,140 @@
+/* ---------- Base ---------- */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  color: #222;
+  background: #f7f7f7;
+}
+
+/* ---------- Layout ---------- */
+
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 280px;
+  background: #ffffff;
+  border-right: 1px solid #ddd;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.blog-title {
+  margin-top: 0;
+  font-size: 1.6rem;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+}
+
+.post-list li {
+  margin-bottom: 12px;
+}
+
+.post-list a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.05rem;
+}
+
+.post-list a:hover {
+  text-decoration: underline;
+}
+
+/* Content */
+
+.content {
+  flex: 1;
+  background: #f7f7f7;
+}
+
+.post-frame {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: #ffffff;
+}
+
+/* ---------- Post styling ---------- */
+/* These styles apply inside each post page */
+
+.post {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 32px 64px;
+}
+
+.post h1 {
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+.post h2 {
+  font-size: 1.2rem;
+  font-weight: normal;
+  color: #666;
+  margin-top: 0;
+  margin-bottom: 32px;
+}
+
+.post p {
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.post figure {
+  margin: 32px 0;
+}
+
+.post img {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+.post figcaption {
+  font-size: 0.9rem;
+  color: #555;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.post .attribution {
+  margin-top: 48px;
+  font-style: italic;
+  color: #666;
+  font-size: 0.95rem;
+
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .layout {
+    flex-direction: column;
+  }
+
+  .content {
+    flex: none;
+    height: 100vh;
+  }
+}

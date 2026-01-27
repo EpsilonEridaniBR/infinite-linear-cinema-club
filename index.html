@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Simple Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <nav class="sidebar">
+    <h1 class="blog-title">My Blog</h1>
+    <ul class="post-list">
+      <li>
+        <a href="posts/vicky-cristina-ted-fred-barcelona.html" target="post-frame">
+          #1 Vicky Cristina Ted Fred Barcelona
+        </a>
+      </li>
+      <li>
+        <a href="posts/second-post.html" target="post-frame">
+          #2 Four Weddings and No Jobs
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main content -->
+  <main class="content">
+    <iframe
+      name="post-frame"
+      src="posts/vicky-cristina-ted-fred-barcelona.html"
+      class="post-frame"
+      title="Blog post"
+    ></iframe>
+  </main>
+
+</div>
+
+</body>
+</html>
